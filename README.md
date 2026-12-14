@@ -18,7 +18,7 @@ Data is fetched at runtime, in one request, from the
 the Data fetching module project from the
 [D3 ❤️ React course](https://www.react-graph-gallery.com/react-d3-dataviz-course).
 
-**Live:** not deployed yet.
+**Live:** https://j-sirgo.github.io/world-temperature-heatmap/
 
 ## Run
 
